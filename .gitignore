@@ -1,0 +1,12 @@
+# Compiled class files & NetBeans build output
+*.class
+build/
+dist/
+
+# NetBeans private user settings
+nbproject/private/
+
+# Log & OS files
+*.log
+.DS_Store
+Thumbs.db
